@@ -1,0 +1,4 @@
+{
+    "editor.codeActionWidget.includeNearbyQuickFixes": false,
+    "java.debug.settings.onBuildFailureProceed": true
+}

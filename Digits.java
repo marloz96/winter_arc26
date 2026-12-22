@@ -1,6 +1,8 @@
 public class Digits {
     public static void main(String[] args){
-
+        
+//program exercise for adding up all values in number n
+        
     int n = 157;
     int sum = 0;
 

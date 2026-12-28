@@ -75,7 +75,7 @@ main was outside the class. Every method has to be inside one. Moved the closing
 Removed the base case and got infinite recursion (stack overflow). Put it back.
 
 --------------------------------------------------------
-Day 4: Arrays (Dec 28)
+Day 4: Arrays
 --------------------------------------------------------
 
 Picture: An array is a train with a fixed number of cars, numbered from 0. My variable is a slip saying which track the train is on.

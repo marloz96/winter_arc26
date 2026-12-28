@@ -32,3 +32,66 @@ Day 1 - How Java runs + types under the hood:
         - void: it gives nothing back when it finishes
         - main: the exact name the JVM looks for
         - String[] args: a spot for extra info typed after java Types in the terminal
+--------------------------------------------------------
+Day 2: Methods
+--------------------------------------------------------
+
+Picture: A method is a vending machine: parameters go in, the return value comes out.
+
+Built: isPrime, gcf, lcm
+
+Learned
+
+println is for my eyes; return is for my code.
+Java passes a photocopy of the value, so changing an int parameter doesn't change my variable.
+Checks that must always run go before the loop (guard, loop, exit).
+< doesn't include the end value.
+
+Broke / why / fix
+
+isPrime(1) returned true. The check was inside a loop that never ran. Moved it before the loop.
+"Cannot find symbol" style scope bug: smaller was declared inside the if braces. Declared it outside.
+Type mismatch: used i = 1 as a loop condition. The condition has to be true or false: i >= 1.
+lcm(100000, 100000) printed 14100 because a * b overflowed. Divide before multiplying: a / common * b.
+
+
+--------------------------------------------------------
+Day 3: Call stack and recursion 
+--------------------------------------------------------
+
+Picture: Every method call is a sticky note on a stack. The top note finishes first.
+
+Built: recursive factorial and sumDigits; stepped through factorial in the debugger
+
+Learned
+
+Calls stack up going down; answers come back going up.
+Every recursive method needs a base case, and each call has to move toward it.
+Each call gets its own n.
+
+Broke / why / fix
+
+main was outside the class. Every method has to be inside one. Moved the closing brace.
+Removed the base case and got infinite recursion (stack overflow). Put it back.
+
+--------------------------------------------------------
+Day 4: Arrays (Dec 28)
+--------------------------------------------------------
+
+Picture: An array is a train with a fixed number of cars, numbered from 0. My variable is a slip saying which track the train is on.
+
+Built: biggest, reverse
+
+Learned
+
+Valid indexes are 0 to length - 1. Going past that crashes.
+b = a copies the slip, not the train. new builds another train.
+b[0] = 5 changes cargo; b = new int[]{...} changes the slip.
+Swap with a spare: save, overwrite, restore.
+Reversing only needs length / 2 swaps; the right car is length - 1 - i.
+void does the job and hands nothing back.
+
+Broke / why / fix
+
+Thought reading past the end returns nothing. It throws ArrayIndexOutOfBoundsException.
+Couldn't print reverse(...) because it's void. Call it first, then print with System.out.println(java.util.Arrays.toString(some array));

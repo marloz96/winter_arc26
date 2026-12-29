@@ -95,3 +95,5 @@ Broke / why / fix
 
 Thought reading past the end returns nothing. It throws ArrayIndexOutOfBoundsException.
 Couldn't print reverse(...) because it's void. Call it first, then print with System.out.println(java.util.Arrays.toString(some array));
+
+- Binary search halves a sorted array each look using two fences, `low` and `high`: O(log n), while linear search is O(n).
